@@ -56,14 +56,14 @@
 
 ---
 
-### 🏏 IPL Prediction System *(coming soon — uploading)*
+### 🏏 IPL Prediction System 
 > Statistical model to predict IPL match outcomes
 - Built using historical IPL data with feature engineering
 - **Tech:** Python, Pandas, Scikit-learn, Statistics
 
 ---
 
-### 📊 Canteen Sales Analysis *(coming soon — fixing)*
+### 📊 Canteen Sales Analysis 
 > End-to-end EDA on real canteen sales data with interactive dashboard
 - Data cleaning, EDA, visualizations, and business insights
 - **Tech:** Python, Pandas, Matplotlib, Seaborn, Streamlit
